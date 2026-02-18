@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products | Sweet Delights</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Sweet Delights</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="product.html" class="active">Products</a></li>
+                <li><a href="cart.html">Cart</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="banner" style="height: 30vh; background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1350&q=80');">
+        <div>
+            <h1>Our Fresh Menu</h1>
+            <p>Baked with love, delivered to your doorstep.</p>
+        </div>
+    </section>
+
+    <main class="container">
+        <!-- FILTER BUTTONS -->
+        <div class="filters">
+    <button class="filter-btn active" data-filter="all">
+        <i class="fas fa-utensils"></i> All Items
+    </button>
+    <button class="filter-btn" data-filter="bread">
+        <i class="fas fa-bread-slice"></i> Bread
+    </button>
+    <button class="filter-btn" data-filter="pastry">
+        <i class="fas fa-croissant"></i> Pastries
+    </button>
+    <button class="filter-btn" data-filter="cake">
+        <i class="fas fa-birthday-cake"></i> Cakes
+    </button>
+</div>
+
+        <!-- 12 PRODUCTS GRID -->
+        <div class="product-grid" id="product-list">
+            
+            <!-- Bread Section -->
+            <div class="product-card" data-category="bread">
+                <img src="https://images.unsplash.com/photo-1585478259715-876a6a81fc08?auto=format&fit=crop&w=400&q=80" alt="Sourdough">
+                <h3>Artisan Sourdough</h3>
+                <p class="price">RM 7.50</p>
+                <button class="add-btn" onclick="addToCart('Artisan Sourdough', 7.50)"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+            </div>
+
+            <div class="product-card" data-category="bread">
+                <img src="https://images.unsplash.com/photo-1586444248902-2f64eddc13df?auto=format&fit=crop&w=400&q=80" alt="Baguette">
+                <h3>French Baguette</h3>
+                <p class="price">RM 5.00</p>
+                <button class="add-btn" onclick="addToCart('French Baguette', 5.00)"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+            </div>
+
+            <div class="product-card" data-category="bread">
+                <img src="https://images.unsplash.com/photo-1549931319-a545dcf3bc73?auto=format&fit=crop&w=400&q=80" alt="Rye Bread">
+                <h3>Rye Bread</h3>
+                <p class="price">RM 8.00</p>
+                <button class="add-btn" onclick="addToCart('Rye Bread', 8.00)"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+            </div>
+
+            <div class="product-card" data-category="bread">
+                <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=400&q=80" alt="Whole Wheat">
+                <h3>Whole Wheat Loaf</h3>
+                <p class="price">RM 6.50</p>
+                <button class="add-btn" onclick="addToCart('Whole Wheat Loaf', 6.50)"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+            </div>
+
+            <!-- Pastry Section -->
+            <div class="product-card" data-category="pastry">
+                <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=400&q=80" alt="Croissant">
+                <h3>Chocolate Croissant</h3>
+                <p class="price">RM 4.25</p>
+                <button class="add-btn" onclick="addToCart('Chocolate Croissant', 4.25)"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+            </div>
+
+            <div class="product-card" data-category="pastry">
+                <img src="https://images.unsplash.com/photo-1509365465985-25d11c17e812?auto=format&fit=crop&w=400&q=80" alt="Cinnamon Roll">
+                <h3>Cinnamon Roll</h3>
+                <p class="price">RM 6.00</p>
+                <button class="add-btn" onclick="addToCart('Cinnamon Roll', 6.00)"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+            </div>
+
+            <div class="product-card" data-category="pastry">
+                <img src="https://sugarpursuit.com/wp-content/uploads/2023/08/Apple-turnover-recipe-thumbnail.jpg" alt="Apple Turnover">
+                <h3>Apple Turnover</h3>
+                <p class="price">RM 4.50</p>
+                <button class="add-btn" onclick="addToCart('Apple Turnover', 4.50)"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+            </div>
+
+            <div class="product-card" data-category="pastry">
+                <img src="https://wildernesswife.com/wp-content/uploads/2023/09/jordan_marsh_blueberry_muffin1.jpg" alt="Muffin">
+                <h3>Blueberry Muffin</h3>
+                <p class="price">RM 3.50</p>
+                <button class="add-btn" onclick="addToCart('Blueberry Muffin', 3.50)"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+            </div>
+
+            <!-- Cake Section -->
+            <div class="product-card" data-category="cake">
+                <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=400&q=80" alt="Strawberry Cake">
+                <h3>Strawberry Cake</h3>
+                <p class="price">RM 65.00</p>
+                <button class="add-btn" onclick="addToCart('Strawberry Cake', 65.00)"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+            </div>
+
+            <div class="product-card" data-category="cake">
+                <img src="https://images.unsplash.com/photo-1586788680434-30d324b2d46f?auto=format&fit=crop&w=400&q=80" alt="Red Velvet">
+                <h3>Red Velvet Cake</h3>
+                <p class="price">RM 75.00</p>
+                <button class="add-btn" onclick="addToCart('Red Velvet Cake', 75.00)"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+            </div>
+
+            <div class="product-card" data-category="cake">
+                <img src="https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=400&q=80" alt="Cheesecake">
+                <h3>NY Cheesecake</h3>
+                <p class="price">RM 55.00</p>
+                <button class="add-btn" onclick="addToCart('NY Cheesecake', 55.00)"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+            </div>
+
+            <div class="product-card" data-category="cake">
+                <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=400&q=80" alt="Tiramisu">
+                <h3>Classic Tiramisu</h3>
+                <p class="price">RM 15.00</p>
+                <button class="add-btn" onclick="addToCart('Classic Tiramisu', 15.00)"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+            </div>
+
+        </div>
+    </main>
+
+    <script>
+        const filterButtons = document.querySelectorAll('.filter-btn');
+const productCards = document.querySelectorAll('.product-card');
+
+filterButtons.forEach(button => {
+    button.addEventListener('click', () => {
+        // 1. Decoration: Remove 'active' class from all buttons
+        filterButtons.forEach(btn => btn.classList.remove('active'));
+        // 2. Decoration: Add 'active' class to the clicked button
+        button.classList.add('active');
+
+        // 3. Logic: Filter the products
+        const filterValue = button.getAttribute('data-filter');
+        productCards.forEach(card => {
+            const cardCategory = card.getAttribute('data-category');
+            if (filterValue === 'all' || filterValue === cardCategory) {
+                card.style.display = 'block';
+            } else {
+                card.style.display = 'none';
+            }
+        });
+    });
+});
+
+        // --- CART SYSTEM ---
+        function addToCart(name, price) {
+            let cart = JSON.parse(localStorage.getItem('bakeryCart')) || [];
+            cart.push({ name: name, price: price });
+            localStorage.setItem('bakeryCart', JSON.stringify(cart));
+            
+            // Visual feedback
+            alert(name + " has been added to your cart!");
+        }
+    </script>
+
+</body>
+</html>

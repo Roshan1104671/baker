@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact | Sweet Delights</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Sweet Delights</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="product.html">Products</a></li>
+                <li><a href="cart.html">Cart</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <div id="contact-area">
+            <h2>Send us a Message</h2>
+            <form id="contactForm">
+                <input type="text" placeholder="Full Name" required style="width:100%; padding:10px; margin:10px 0;">
+                <input type="email" placeholder="Email" required style="width:100%; padding:10px; margin:10px 0;">
+                <textarea placeholder="Your message" style="width:100%; padding:10px; margin:10px 0;"></textarea>
+                <button type="submit" class="btn">Register Email</button>
+            </form>
+        </div>
+
+        <!-- 3. RESIZED MAP -->
+        <h2 style="text-align: center; margin-top: 40px;">Our Location</h2>
+        <div class="map-container">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3982.729164609503!2d101.4349533747316!3d3.4160376965585177!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31cc61341a471d07%3A0x62057ac251b87420!2sUniversiti%20Selangor%20(UNISEL)%20Bestari%20Jaya!5e0!3m2!1sen!2smy!4v1771397836277!5m2!1sen!2smy" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </div>
+
+    <script>
+        // 6. THANK YOU MESSAGE
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            document.getElementById('contact-area').innerHTML = `
+                <div style="text-align:center; padding: 40px; background: #fff; border-radius: 10px;">
+                    <i class="fas fa-check-circle" style="font-size: 3rem; color: green;"></i>
+                    <h2>Thank You!</h2>
+                    <p>Your email has been registered successfully. We will be in touch soon.</p>
+                </div>
+            `;
+        });
+    </script>
+</body>
+</html>
